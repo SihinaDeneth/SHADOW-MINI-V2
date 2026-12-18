@@ -6,7 +6,7 @@ function convertToBool(text, fault = 'true') {
 }
 module.exports = {
 SESSION_ID: process.env.SESSION_ID || "",
-ALIVE_IMG: process.env.ALIVE_IMG || "https://github.com/DANUWA-MD/DANUWA-MD/blob/main/images/DANUWA-MD.png?raw=true",
+ALIVE_IMG: process.env.ALIVE_IMG || "https://github.com/shadowminiDeneth/SHADOW-MINI-V2/blob/main/images/WhatsApp%20Image%202026-12-17%20at%2021.28.17.jpeg?raw=true",
 ALIVE_MSG: process.env.ALIVE_MSG || "*Hello👋 SHADOW-MD Is Alive Now😍*",
 BOT_OWNER: '94752639454',  // Replace with the owner's phone number
 
